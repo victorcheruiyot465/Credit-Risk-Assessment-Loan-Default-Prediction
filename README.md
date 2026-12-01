@@ -33,3 +33,8 @@ LOAN_DATA=data/your_loans.csv python -m src.run
 
 ## Important limitations
 The built-in data is synthetic and is only for demonstrating a workflow. It is not evidence of real lending performance and must not be used for credit decisions. A production model requires representative, lawfully obtained data, leakage checks, calibration, fairness and adverse-impact assessment, explainability, governance, human review and ongoing monitoring. The threshold in this demo is illustrative.
+
+
+## Interactive dashboard
+
+Start the local dashboard with `streamlit run app.py` after installing `requirements.txt`. The dashboard uses the existing project workflow and clearly labels sample data and model limitations.
